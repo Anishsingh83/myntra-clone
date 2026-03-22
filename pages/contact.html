@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us – Myntra</title>
+  <link rel="stylesheet" href="../CSS/index.css">
+  <link rel="stylesheet" href="../CSS/info-pages.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"/>
+</head>
+<body>
+<header>
+  <div class="logo_container"><a href="../index.html"><img class="myntra_home" src="../images/myntra_logo.webp" alt="Myntra"></a></div>
+  <nav class="nav_bar">
+    <a href="../index.html">Men</a><a href="../index.html">Women</a>
+    <a href="../index.html">Kids</a><a href="../index.html">Home &amp; Living</a>
+    <a href="../index.html">Beauty</a><a href="#">Studio <sup>New</sup></a>
+  </nav>
+  <div class="search_bar">
+    <span class="material-symbols-outlined search_icon">search</span>
+    <input class="search_input" placeholder="Search for products, brands and more">
+  </div>
+  <div class="action_bar">
+    <a class="action_container" href="profile.html"><span class="material-symbols-outlined action_icon">person</span><span class="action_name">Profile</span></a>
+    <a class="action_container" href="wishlist.html"><span class="material-symbols-outlined action_icon">favorite</span><span class="action_name">Wishlist</span><span class="wishlist-item-count">0</span></a>
+    <a class="action_container" href="bag.html"><span class="material-symbols-outlined action_icon">shopping_bag</span><span class="action_name">Bag</span><span class="bag-item-count">0</span></a>
+  </div>
+</header>
+
+<main>
+  <div class="info-hero contact-hero">
+    <div class="info-hero-content">
+      <h1>How Can We Help?</h1>
+      <p>Our support team is available 7 days a week, 8 AM – 11 PM</p>
+    </div>
+  </div>
+
+  <div class="info-page-container">
+
+    <div class="contact-channels">
+      <div class="contact-channel-card">
+        <div class="channel-icon">💬</div>
+        <h3>Live Chat</h3>
+        <p>Chat with a support agent instantly. Average response time: under 2 minutes.</p>
+        <button class="btn-channel" onclick="showToast('Live chat coming soon!')">Start Chat</button>
+      </div>
+      <div class="contact-channel-card">
+        <div class="channel-icon">📞</div>
+        <h3>Call Us</h3>
+        <p>Speak to our team directly.<br><strong>1800-102-3547</strong><br>Toll-free · 8 AM–11 PM daily</p>
+        <a href="tel:18001023547" class="btn-channel">Call Now</a>
+      </div>
+      <div class="contact-channel-card">
+        <div class="channel-icon">📧</div>
+        <h3>Email Support</h3>
+        <p>For non-urgent queries. We respond within 24 hours.<br><strong>support@myntra.com</strong></p>
+        <a href="mailto:support@myntra.com" class="btn-channel">Send Email</a>
+      </div>
+    </div>
+
+    <section class="info-section">
+      <h2 class="section-title">Send Us a Message</h2>
+      <div class="contact-form-card">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" id="c-name" placeholder="Your name">
+          </div>
+          <div class="form-group">
+            <label>Email Address *</label>
+            <input type="email" id="c-email" placeholder="your@email.com">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Order ID (if applicable)</label>
+            <input type="text" id="c-order" placeholder="e.g. ORD123456">
+          </div>
+          <div class="form-group">
+            <label>Subject *</label>
+            <select id="c-subject">
+              <option value="">Select a topic</option>
+              <option>Order not received</option>
+              <option>Return / Refund request</option>
+              <option>Wrong item delivered</option>
+              <option>Payment issue</option>
+              <option>Account / Login help</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Message *</label>
+          <textarea id="c-msg" rows="5" placeholder="Describe your issue in detail..."></textarea>
+        </div>
+        <button class="btn-save" onclick="submitContact()">Send Message</button>
+        <p id="contact-confirm" style="display:none;color:#03a685;margin-top:12px;font-weight:600;">
+          ✅ Message sent! We'll get back to you within 24 hours.
+        </p>
+      </div>
+    </section>
+
+    <section class="info-section">
+      <h2 class="section-title">Our Offices</h2>
+      <div class="offices-grid">
+        <div class="office-card">
+          <h4>🏢 Bengaluru HQ</h4>
+          <p>Myntra Designs Pvt. Ltd.<br>Survey No. 17/9-11, Maruthi Chambers<br>Outer Ring Road, Marathahalli<br>Bengaluru – 560 037</p>
+        </div>
+        <div class="office-card">
+          <h4>🏢 Mumbai Office</h4>
+          <p>Level 5, WeWork BKC<br>G Block, Bandra Kurla Complex<br>Mumbai – 400 051</p>
+        </div>
+        <div class="office-card">
+          <h4>🏢 Delhi Office</h4>
+          <p>Unit 301, Vatika Business Park<br>Sohna Road, Sector 49<br>Gurugram – 122 018</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="footer_container">
+    <div class="footer_column"><h3>ONLINE SHOPPING</h3>
+      <a href="../index.html">Men</a><a href="../index.html">Women</a><a href="../index.html">Kids</a>
+      <a href="../index.html">Home &amp; Living</a><a href="../index.html">Beauty</a>
+      <a href="gift-card.html">Gift Card</a><a href="insider.html">Myntra Insider</a></div>
+    <div class="footer_column"><h3>USEFUL LINKS</h3>
+      <a href="blog.html">Blog</a><a href="careers.html">Careers</a>
+      <a href="press.html">Press</a><a href="contact.html">Contact Us</a>
+      <a href="faq.html">FAQ</a><a href="terms.html">T&amp;C</a><a href="privacy.html">Privacy Policy</a></div>
+    <div class="footer_column"><h3>EXPERIENCE MYNTRA APP ON</h3>
+      <a href="#">Google Play</a><a href="#">App Store</a></div>
+  </div>
+  <hr>
+  <div class="copyright">© 2024 www.myntra.com. All rights reserved.</div>
+</footer>
+
+<script src="../data/items.js"></script>
+<script src="../script/index.js"></script>
+<script>
+  initShared();
+  function submitContact() {
+    const name = document.getElementById('c-name').value.trim();
+    const email = document.getElementById('c-email').value.trim();
+    const msg = document.getElementById('c-msg').value.trim();
+    if (!name || !email || !msg) { showToast('Please fill all required fields'); return; }
+    document.getElementById('contact-confirm').style.display = 'block';
+    showToast('Message sent! ✅');
+  }
+</script>
+</body>
+</html>

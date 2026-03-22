@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Myntra Clone</title>
+  <link rel="stylesheet" href="CSS/index.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"/>
+</head>
+<body>
+
+<header>
+  <div class="logo_container">
+    <a href="index.html"><img class="myntra_home" src="images/myntra_logo.webp" alt="Myntra"></a>
+  </div>
+  <nav class="nav_bar">
+    <a href="#" onclick="filterCat('men')">Men</a>
+    <a href="#" onclick="filterCat('women')">Women</a>
+    <a href="#" onclick="filterCat('kids')">Kids</a>
+    <a href="#" onclick="filterCat('home')">Home &amp; Living</a>
+    <a href="#" onclick="filterCat('beauty')">Beauty</a>
+    <a href="#">Studio <sup>New</sup></a>
+  </nav>
+  <div class="search_bar">
+    <span class="material-symbols-outlined search_icon">search</span>
+    <input class="search_input" placeholder="Search for products, brands and more">
+  </div>
+  <div class="action_bar">
+    <a class="action_container" href="pages/profile.html">
+      <span class="material-symbols-outlined action_icon">person</span>
+      <span class="action_name">Profile</span>
+    </a>
+    <a class="action_container" href="pages/wishlist.html">
+      <span class="material-symbols-outlined action_icon">favorite</span>
+      <span class="action_name">Wishlist</span>
+      <span class="wishlist-item-count">0</span>
+    </a>
+    <a class="action_container" href="pages/bag.html">
+      <span class="material-symbols-outlined action_icon">shopping_bag</span>
+      <span class="action_name">Bag</span>
+      <span class="bag-item-count">0</span>
+    </a>
+  </div>
+</header>
+
+<!-- Category Tabs -->
+<div class="cat-tabs-bar">
+  <button class="cat-tab active" data-cat="all">All</button>
+  <button class="cat-tab" data-cat="men">Men</button>
+  <button class="cat-tab" data-cat="women">Women</button>
+  <button class="cat-tab" data-cat="kids">Kids</button>
+  <button class="cat-tab" data-cat="home">Home &amp; Living</button>
+  <button class="cat-tab" data-cat="beauty">Beauty</button>
+</div>
+
+<!-- Toolbar -->
+<div class="toolbar">
+  <span id="results-count" class="results-count"></span>
+  <div class="sort-wrap">
+    <label for="sort-select">Sort by:</label>
+    <select id="sort-select">
+      <option value="default">Recommended</option>
+      <option value="price-asc">Price: Low to High</option>
+      <option value="price-desc">Price: High to Low</option>
+      <option value="discount">Biggest Discount</option>
+      <option value="rating">Top Rated</option>
+    </select>
+  </div>
+</div>
+
+<main>
+  <div class="items-container"></div>
+</main>
+
+<footer>
+  <div class="footer_container">
+    <div class="footer_column">
+      <h3>ONLINE SHOPPING</h3>
+      <a href="#" onclick="filterCat('men')">Men</a>
+      <a href="#" onclick="filterCat('women')">Women</a>
+      <a href="#" onclick="filterCat('kids')">Kids</a>
+      <a href="#" onclick="filterCat('home')">Home &amp; Living</a>
+      <a href="#" onclick="filterCat('beauty')">Beauty</a>
+      <a href="pages/gift-card.html">Gift Card</a>
+      <a href="pages/insider.html">Myntra Insider</a>
+    </div>
+    <div class="footer_column">
+      <h3>USEFUL LINKS</h3>
+      <a href="pages/blog.html">Blog</a>
+      <a href="pages/careers.html">Careers</a>
+      <a href="pages/press.html">Press</a>
+      <a href="pages/contact.html">Contact Us</a>
+      <a href="pages/faq.html">FAQ</a>
+      <a href="pages/terms.html">T&amp;C</a>
+      <a href="pages/privacy.html">Privacy Policy</a>
+    </div>
+    <div class="footer_column">
+      <h3>EXPERIENCE MYNTRA APP ON</h3>
+      <a href="#">Google Play</a>
+      <a href="#">App Store</a>
+    </div>
+  </div>
+  <hr>
+  <div class="copyright">© 2024 www.myntra.com. All rights reserved.</div>
+</footer>
+
+<script src="data/items.js"></script>
+<script src="script/index.js"></script>
+<script>
+
+  function filterCat(cat) {
+    currentCategory = cat;
+    document.querySelectorAll('.cat-tab').forEach(t => t.classList.toggle('active', t.dataset.cat === cat));
+    renderItems();
+  }
+  homePageInit();
+</script>
+</body>
+</html>

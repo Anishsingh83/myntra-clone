@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ – Myntra</title>
+  <link rel="stylesheet" href="../CSS/index.css">
+  <link rel="stylesheet" href="../CSS/info-pages.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"/>
+</head>
+<body>
+<header>
+  <div class="logo_container"><a href="../index.html"><img class="myntra_home" src="../images/myntra_logo.webp" alt="Myntra"></a></div>
+  <nav class="nav_bar">
+    <a href="../index.html">Men</a><a href="../index.html">Women</a>
+    <a href="../index.html">Kids</a><a href="../index.html">Home &amp; Living</a>
+    <a href="../index.html">Beauty</a><a href="#">Studio <sup>New</sup></a>
+  </nav>
+  <div class="search_bar">
+    <span class="material-symbols-outlined search_icon">search</span>
+    <input class="search_input" placeholder="Search for products, brands and more">
+  </div>
+  <div class="action_bar">
+    <a class="action_container" href="profile.html"><span class="material-symbols-outlined action_icon">person</span><span class="action_name">Profile</span></a>
+    <a class="action_container" href="wishlist.html"><span class="material-symbols-outlined action_icon">favorite</span><span class="action_name">Wishlist</span><span class="wishlist-item-count">0</span></a>
+    <a class="action_container" href="bag.html"><span class="material-symbols-outlined action_icon">shopping_bag</span><span class="action_name">Bag</span><span class="bag-item-count">0</span></a>
+  </div>
+</header>
+
+<main>
+  <div class="info-page-container" style="padding-top:40px">
+    <h1 class="page-main-title">Frequently Asked Questions</h1>
+    <p class="page-main-sub">Find quick answers to the most common questions about shopping on Myntra.</p>
+
+    <div class="faq-search-wrap">
+      <span class="material-symbols-outlined" style="color:#94969f;font-size:20px">search</span>
+      <input type="text" id="faq-search" placeholder="Search your question..." oninput="filterFAQ(this.value)">
+    </div>
+
+    <div class="faq-cat-bar">
+      <button class="faq-cat active" onclick="setCat('all',this)">All</button>
+      <button class="faq-cat" onclick="setCat('orders',this)">Orders</button>
+      <button class="faq-cat" onclick="setCat('returns',this)">Returns &amp; Refunds</button>
+      <button class="faq-cat" onclick="setCat('payment',this)">Payment</button>
+      <button class="faq-cat" onclick="setCat('account',this)">Account</button>
+      <button class="faq-cat" onclick="setCat('delivery',this)">Delivery</button>
+    </div>
+
+    <div class="faq-list" id="faq-list">
+
+      <div class="faq-item" data-cat="orders">
+        <button class="faq-question" onclick="toggleFAQ(this)">How do I place an order on Myntra? <span class="faq-chevron">▾</span></button>
+        <div class="faq-answer"><p>Browse or search for a product, select your size/colour, click <strong>Add to Bag</strong>, review your bag, and click <strong>Place Order</strong>. You'll receive a confirmation immediately.</p></div>
+      </div>
+
+      <div class="faq-item" data-cat="orders">
+        <button class="faq-question" onclick="toggleFAQ(this)">Can I modify or cancel my order after placing it? <span class="faq-chevron">▾</span></button>
+        <div class="faq-answer"><p>Orders can be cancelled within 24 hours from the <strong>My Orders</strong> section in your Profile. Once shipped, cancellation is not possible — but you can return after delivery.</p></div>
+      </div>
+
+      <div class="faq-item" data-cat="delivery">
+        <button class="faq-question" onclick="toggleFAQ(this)">How long does delivery take? <span class="faq-chevron">▾</span></button>
+        <div class="faq-answer"><p>Standard delivery takes <strong>3–7 business days</strong>. Metro cities typically receive orders within 2–4 days. Express delivery (1–2 days) is available on select products.</p></div>
+      </div>
+
+      <div class="faq-item" data-cat="delivery">
+        <button class="faq-question" onclick="toggleFAQ(this)">Is there a minimum order value for free delivery? <span class="faq-chevron">▾</span></button>
+        <div class="faq-answer"><p>Free delivery on all orders above <strong>₹799</strong>. Orders below ₹799 incur a convenience fee of ₹99. Myntra Insider members get free delivery on all orders.</p></div>
+      </div>
+
+      <div class="faq-item" data-cat="returns">
+        <button class="faq-question" onclick="toggleFAQ(this)">What is Myntra's return policy? <span class="faq-chevron">▾</span></button>
+        <div class="faq-answer"><p>Most items have a <strong>14-day return window</strong> from delivery date. Items must be unused, unwashed, and in original packaging with all tags intact. Innerwear, swimwear, and earrings are non-returnable for hygiene reasons.</p></div>
+      </div>
+
+      <div class="faq-item" data-cat="returns">
+        <button class="faq-question" onclick="toggleFAQ(this)">How long does a refund take? <span class="faq-chevron">▾</span></button>
+        <div class="faq-answer">
+          <p>Once your return is picked up and quality-checked (2–3 days), the refund is initiated:</p>
+          <ul>
+            <li><strong>Myntra Wallet / UPI:</strong> Instant to 24 hours</li>
+            <li><strong>Debit / Credit Card:</strong> 5–7 business days</li>
+            <li><strong>Net Banking:</strong> 3–5 business days</li>
+            <li><strong>COD:</strong> 5–7 business days (via NEFT)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item" data-cat="payment">
+        <button class="faq-question" onclick="toggleFAQ(this)">What payment methods are accepted? <span class="faq-chevron">▾</span></button>
+        <div class="faq-answer"><p>We accept: Credit &amp; Debit Cards (Visa, Mastercard, Amex, RuPay), UPI (GPay, PhonePe, Paytm, BHIM), Net Banking (40+ banks), Myntra Wallet, No-cost EMI on orders above ₹3,000, and Cash on Delivery (up to ₹50,000).</p></div>
+      </div>
+
+      <div class="faq-item" data-cat="payment">
+        <button class="faq-question" onclick="toggleFAQ(this)">Is it safe to save my card details on Myntra? <span class="faq-chevron">▾</span></button>
+        <div class="faq-answer"><p>Yes. Myntra uses PCI-DSS Level 1 compliant payment infrastructure. Card data is tokenised as per RBI guidelines. All transactions are secured with 256-bit SSL encryption.</p></div>
+      </div>
+
+      <div class="faq-item" data-cat="account">
+        <button class="faq-question" onclick="toggleFAQ(this)">How do I reset my password? <span class="faq-chevron">▾</span></button>
+        <div class="faq-answer"><p>Click <strong>Login → Forgot Password</strong>. Enter your registered email or mobile number and we'll send an OTP. If you can't access your account, contact us at support@myntra.com.</p></div>
+      </div>
+
+      <div class="faq-item" data-cat="account">
+        <button class="faq-question" onclick="toggleFAQ(this)">How do I delete my Myntra account? <span class="faq-chevron">▾</span></button>
+        <div class="faq-answer"><p>Go to <strong>Profile → Settings → Delete Account</strong>. All order history, wallet balance, and Insider points will be permanently lost. This action cannot be undone.</p></div>
+      </div>
+
+    </div>
+
+    <div class="faq-still-need">
+      <h3>Still need help?</h3>
+      <p>Our team is available 7 days a week, 8 AM – 11 PM</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px">
+        <a href="contact.html" class="btn-primary">Contact Support</a>
+        <a href="tel:18001023547" class="btn-outline">📞 1800-102-3547</a>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="footer_container">
+    <div class="footer_column"><h3>ONLINE SHOPPING</h3>
+      <a href="../index.html">Men</a><a href="../index.html">Women</a><a href="../index.html">Kids</a>
+      <a href="gift-card.html">Gift Card</a><a href="insider.html">Myntra Insider</a></div>
+    <div class="footer_column"><h3>USEFUL LINKS</h3>
+      <a href="blog.html">Blog</a><a href="careers.html">Careers</a>
+      <a href="press.html">Press</a><a href="contact.html">Contact Us</a>
+      <a href="faq.html">FAQ</a><a href="terms.html">T&amp;C</a><a href="privacy.html">Privacy Policy</a></div>
+    <div class="footer_column"><h3>EXPERIENCE MYNTRA APP ON</h3>
+      <a href="#">Google Play</a><a href="#">App Store</a></div>
+  </div>
+  <hr>
+  <div class="copyright">© 2024 www.myntra.com. All rights reserved.</div>
+</footer>
+
+<script src="../data/items.js"></script>
+<script src="../script/index.js"></script>
+<script>
+  initShared();
+  function toggleFAQ(btn) {
+    const item = btn.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+  function setCat(cat, btn) {
+    document.querySelectorAll('.faq-cat').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.faq-item').forEach(item => {
+      item.style.display = (cat === 'all' || item.dataset.cat === cat) ? 'block' : 'none';
+    });
+  }
+  function filterFAQ(val) {
+    const q = val.toLowerCase();
+    document.querySelectorAll('.faq-item').forEach(item => {
+      item.style.display = item.textContent.toLowerCase().includes(q) ? 'block' : 'none';
+    });
+  }
+</script>
+</body>
+</html>

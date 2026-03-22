@@ -1,0 +1,61 @@
+.page-container { width:min(1100px,94%); margin:32px auto; }
+
+.page-header-row {
+  display:flex; align-items:baseline; gap:12px; margin-bottom:24px;
+  border-bottom:1px solid #eaeaec; padding-bottom:16px;
+}
+.page-title { font-size:20px; font-weight:700; color:#282c3f; }
+.page-subtitle { font-size:13px; color:#94969f; }
+
+.wishlist-items-container {
+  display:flex; flex-wrap:wrap; gap:16px;
+}
+
+.wl-card {
+  width:210px; background:#fff; border:1px solid #eaeaec;
+  border-radius:4px; overflow:hidden;
+  transition: box-shadow .2s, transform .2s;
+}
+.wl-card:hover { box-shadow:0 4px 16px rgba(0,0,0,.1); transform:translateY(-2px); }
+
+.wl-img-wrap {
+  position:relative; height:260px; background:#f0f0f0; overflow:hidden;
+}
+.wl-img-wrap img { width:100%; height:100%; object-fit:cover; transition:transform .3s; }
+.wl-card:hover .wl-img-wrap img { transform:scale(1.04); }
+
+.wl-badge {
+  position:absolute; top:8px; left:8px;
+  background:#ff3f6c; color:#fff;
+  font-size:9px; font-weight:700; padding:3px 7px; border-radius:2px;
+}
+.wl-discount {
+  position:absolute; bottom:8px; left:8px;
+  background:rgba(0,0,0,.6); color:#fff;
+  font-size:10px; font-weight:700; padding:2px 6px; border-radius:2px;
+}
+.wl-remove-btn {
+  position:absolute; top:6px; right:6px;
+  background:#fff; border:none; border-radius:50%;
+  width:26px; height:26px; font-size:11px; cursor:pointer;
+  display:flex; align-items:center; justify-content:center;
+  box-shadow:0 1px 4px rgba(0,0,0,.15); transition:color .2s;
+}
+.wl-remove-btn:hover { color:#ff3f6c; }
+
+.wl-info { padding:10px 12px 12px; }
+.wl-brand { font-size:13px; font-weight:700; color:#282c3f;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.wl-title { font-size:11px; color:#535766;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin:2px 0 5px; }
+.wl-rating { display:flex; align-items:center; margin-bottom:5px; }
+.wl-price { margin-bottom:10px; }
+
+.btn-move-bag {
+  width:100%; padding:8px; border:none; border-radius:3px;
+  background:#ff3f6c; color:#fff; font-size:12px; font-weight:700;
+  cursor:pointer; letter-spacing:.4px; transition:background .2s;
+}
+.btn-move-bag:hover { background:#dc2755; }
+.btn-move-bag.in-bag { background:#03a685; }
+.btn-move-bag.in-bag:hover { background:#028a6e; }
